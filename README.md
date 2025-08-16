@@ -1,4 +1,4 @@
-# 🎉 PartifulVibe - Event Planning & Mass SMS App
+# 🎉 EventVibe - Event Planning & Mass SMS App
 
 A lightweight event planning application with mass SMS capabilities, built for learning and personal use.
 
@@ -13,7 +13,7 @@ A lightweight event planning application with mass SMS capabilities, built for l
 ## 🏗️ Project Structure
 
 ```
-PartifulVibe/
+EventVibe/
 ├── app/                    # Next.js 14 application (main app)
 ├── packages/
 │   └── types/            # Shared TypeScript types and schemas
